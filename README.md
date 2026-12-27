@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/bhuvan-devops/leetcode/tree/master/0048-rotate-image) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/bhuvan-devops/leetcode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bhuvan-devops/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [3894-traffic-signal-color](https://github.com/bhuvan-devops/leetcode/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/bhuvan-devops/leetcode/tree/master/0242-valid-anagram) |
 | [1544-make-the-string-great](https://github.com/bhuvan-devops/leetcode/tree/master/1544-make-the-string-great) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/bhuvan-devops/leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/bhuvan-devops/leetcode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/bhuvan-devops/leetcode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
+| [3894-traffic-signal-color](https://github.com/bhuvan-devops/leetcode/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
